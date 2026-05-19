@@ -1,0 +1,15 @@
+# requirements-cluster.txt — CUDA GPU (HPC cluster)
+# Install with: pip install -r requirements-cluster.txt
+
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.27.0
+transformers>=4.40.0
+accelerate>=0.29.0
+safetensors>=0.4.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+huggingface_hub>=0.22.0
+scipy>=1.12.0
+xformers>=0.0.25        # memory-efficient attention, speeds up SD and LLaVA on CUDA

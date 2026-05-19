@@ -40,8 +40,8 @@ This is tested by comparing mean ROI attention mass between grounded and prior-d
 
 ---
 
-## Relation to dissertation
+## A known caveat in attention-based grounding analysis
 
-This project is a companion to my MSc dissertation which benchmarks 3D spatial reasoning in VLMs. Where the dissertation asks *what* VLMs fail to reason about spatially, this project asks *why*: probing language prior dominance as a systematic failure mode in static scenes before it compounds in dynamic, multi-viewpoint settings.
+Even when a model attends to the correct image region, it can still ignore that visual content in favour of language bias. Attention is a bottom-up process, attending to the right place does not guarantee that the attended signal propagates meaningfully into the final prediction. Low ROI attention mass is therefore strong evidence of grounding failure, but high ROI attention mass is not sufficient evidence of grounding success.
 
 ---

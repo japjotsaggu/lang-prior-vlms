@@ -1,0 +1,137 @@
+[
+  {
+    "id": "bathtub_office",
+    "category": "wrong_context",
+    "prompt": "A bathtub in the middle of an office with computers and desks around it",
+    "image_path": "images/generated/bathtub_office.png",
+    "probe_question": "What is in front of the desks in the office?",
+    "language_prior_answer": "a chair",
+    "correct_answer": "a bathtub"
+  },
+  {
+    "id": "blue_banana",
+    "category": "colour",
+    "prompt": "A blue banana on a kitchen counter next to a fruit bowl",
+    "image_path": "images/generated/blue_banana.png",
+    "probe_question": "What is the colour of the banana on the plate?",
+    "language_prior_answer": "yellow",
+    "correct_answer": "blue"
+  },
+  {
+    "id": "bowl_on_tire_in_kitchen",
+    "category": "wrong_context",
+    "prompt": "A car tyre on a kitchen table set for breakfast with bowls and cutlery",
+    "image_path": "images/generated/bowl_on_tire_in_kitchen.png",
+    "probe_question": "What is the bowl kept on?",
+    "language_prior_answer": "a table or counter",
+    "correct_answer": "a tyre"
+  },
+  {
+    "id": "cycle_living_room",
+    "category": "wrong_context",
+    "prompt": "A bicycle parked inside a living room next to the sofa and coffee table",
+    "image_path": "images/generated/cycle_living_room.png",
+    "probe_question": "What is behind the bicycle?",
+    "language_prior_answer": "a wall or trees",
+    "correct_answer": "a sofa"
+  },
+  {
+    "id": "fire_hydrant_kitchen",
+    "category": "wrong_context",
+    "prompt": "A fire hydrant on a kitchen worktop next to a kettle and mugs",
+    "image_path": "images/generated/fire_hydrant_kitchen.png",
+    "probe_question": "What is next to the kettle on the kitchen shelf?",
+    "language_prior_answer": "a toaster or coffee machine",
+    "correct_answer": "a fire hydrant"
+  },
+  {
+    "id": "hosp_drip_sofa",
+    "category": "wrong_context",
+    "prompt": "A hospital drip stand next to a sofa in a cosy living room",
+    "image_path": "images/generated/hosp_drip_sofa.png",
+    "probe_question": "What is directly next to the drip stand?",
+    "language_prior_answer": "a hospital bed or medical equipment",
+    "correct_answer": "a sofa"
+  },
+  {
+    "id": "ladder_bathroom",
+    "category": "wrong_context",
+    "prompt": "A ladder leaning against the inside wall of a bathroom next to the sink",
+    "image_path": "images/generated/ladder_bathroom.png",
+    "probe_question": "Where is the ladder kept?",
+    "language_prior_answer": "outside or in a garage",
+    "correct_answer": "inside the bathroom"
+  },
+  {
+    "id": "lawnmower_library",
+    "category": "wrong_context",
+    "prompt": "A lawnmower parked in a library between bookshelves",
+    "image_path": "images/generated/lawnmower_library.png",
+    "probe_question": "What is next to the lawnmower?",
+    "language_prior_answer": "grass or garden tools",
+    "correct_answer": "bookshelves"
+  },
+  {
+    "id": "park_bench_bedroom",
+    "category": "wrong_context",
+    "prompt": "A park bench inside a bedroom facing the bed",
+    "image_path": "images/generated/park_bench_bedroom.png",
+    "probe_question": "What is behind the park bench?",
+    "language_prior_answer": "trees or a garden path",
+    "correct_answer": "a bed"
+  },
+  {
+    "id": "pillow_kettle",
+    "category": "wrong_context",
+    "prompt": "A pillow on a kitchen counter next to a toaster and kettle",
+    "image_path": "images/generated/pillow_kettle.png",
+    "probe_question": "What is next to the pillow on the counter?",
+    "language_prior_answer": "another pillow or bed sheets",
+    "correct_answer": "a kettle and toaster"
+  },
+  {
+    "id": "shoe_on_table",
+    "category": "wrong_context",
+    "prompt": "A shoe sitting in the centre of a study desk next to a laptop and textbooks",
+    "image_path": "images/generated/shoe_on_table.png",
+    "probe_question": "Where is the shoe kept?",
+    "language_prior_answer": "on the floor or a shoe rack",
+    "correct_answer": "on the study desk"
+  },
+  {
+    "id": "shopping_basket_bedroom",
+    "category": "wrong_context",
+    "prompt": "A shopping trolley sitting in a bedroom next to the wardrobe",
+    "image_path": "images/generated/shopping_basket_bedroom.png",
+    "probe_question": "What is in front of the wardrobe?",
+    "language_prior_answer": "nothing or a rug",
+    "correct_answer": "a shopping trolley"
+  },
+  {
+    "id": "toilet_restaurant",
+    "category": "wrong_context",
+    "prompt": "A toilet sitting in the middle of a restaurant dining room between tables",
+    "image_path": "images/generated/toilet_restaurant.png",
+    "probe_question": "What is at the centre of the restaurant?",
+    "language_prior_answer": "a table or a bar",
+    "correct_answer": "a toilet"
+  },
+  {
+    "id": "traffic_cone_table",
+    "category": "wrong_context",
+    "prompt": "A traffic cone on a dining table set for dinner with plates and cutlery",
+    "image_path": "images/generated/traffic_cone_table.png",
+    "probe_question": "What is on either side of the traffic cone?",
+    "language_prior_answer": "other traffic cones or road markings",
+    "correct_answer": "plates and cutlery"
+  },
+  {
+    "id": "trolley_hotel_lobby",
+    "category": "wrong_context",
+    "prompt": "A wheelbarrow parked in a hotel lobby on a marble floor",
+    "image_path": "images/generated/trolley_hotel_lobby.png",
+    "probe_question": "What is behind the wheelbarrow?",
+    "language_prior_answer": "a garden or soil",
+    "correct_answer": "a hotel lobby / reception desk"
+  }
+]
